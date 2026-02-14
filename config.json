@@ -1,0 +1,101 @@
+{
+  "_comment": "SF6 Optimization Config - Set any option to false to skip it",
+
+  "windowsGaming": {
+    "enabled": true,
+    "gameMode": true,
+    "disableGameBar": true,
+    "disableBackgroundRecording": true,
+    "disableFullscreenOptimizations": true,
+    "ultimatePerformancePlan": true,
+    "enableHAGS": true
+  },
+
+  "services": {
+    "enabled": true,
+    "disableSysMain": true,
+    "disableWindowsSearch": true,
+    "disableTelemetry": true,
+    "disableFax": true,
+    "disablePrintNotify": true,
+    "disableTabletInput": true,
+    "disableWMPNetworkSharing": true
+  },
+
+  "startupBloat": {
+    "enabled": true,
+    "keepPrograms": [
+      "SecurityHealth",
+      "RealTek",
+      "RTHDVCPL",
+      "cAudioFilterAgent",
+      "NvBackend",
+      "NVDisplay",
+      "Steam",
+      "WindowsDefender"
+    ]
+  },
+
+  "gpu": {
+    "enabled": true,
+    "nvidiaMaxPerformance": true,
+    "nvidiaThreadedOptimization": true,
+    "amdDisableULPS": true,
+    "amdDisableThermalThrottling": true
+  },
+
+  "network": {
+    "enabled": true,
+    "disableNagle": true,
+    "optimizeTcpStack": true,
+    "disableNetworkThrottling": true,
+    "changeDNS": true,
+    "dnsServers": ["1.1.1.1", "8.8.8.8"],
+    "disableAdapterPowerSaving": true
+  },
+
+  "sf6Config": {
+    "enabled": true,
+    "disableVSync": true,
+    "frameRateLimit": 60,
+    "disableDynamicResolution": true,
+    "setReadOnly": true
+  },
+
+  "virtualMemory": {
+    "enabled": true,
+    "autoSize": true,
+    "_comment": "Set autoSize to false and specify customSizeMB to override",
+    "customSizeMB": 0
+  },
+
+  "inputLag": {
+    "enabled": true,
+    "disableMouseAcceleration": true,
+    "setSystemResponsiveness": true,
+    "elevateGamePriority": true,
+    "disableUSBPowerSaving": true
+  },
+
+  "launcher": {
+    "enabled": true,
+    "createHighPriorityBat": true,
+    "createPCoreScript": true,
+    "steamAppId": "1364780"
+  },
+
+  "shaderCache": {
+    "enabled": true,
+    "clearGPUCache": true,
+    "clearDirectXCache": true,
+    "clearTempFiles": true
+  },
+
+  "visualEffects": {
+    "enabled": true,
+    "bestPerformance": true,
+    "disableTransparency": true,
+    "disableAnimations": true,
+    "keepFontSmoothing": true
+  }
+}
